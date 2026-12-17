@@ -66,7 +66,6 @@ I am looking for junior software engineering, apprenticeship, and placement oppo
 
 <!--START_SECTION:activity-->
 - Created branch in [sealubong2006/basketball-live-score](https://github.com/sealubong2006/basketball-live-score)
-- Pushed 0 commits to [sealubong2006/sealubong2006](https://github.com/sealubong2006/sealubong2006)
 <!--END_SECTION:activity-->
 
 ## Contribution Graph
